@@ -87,7 +87,7 @@ They share two **skills** (reusable rulebooks in `skills/`):
 
 - **product-manager** thinks about *you*, the owner with 30 seconds: what decision each part of the page
   supports, which single action matters most, and where every button sits. It writes the spec and signs off.
-- **ui-designer** owns the look (the "Shipping label" style in `DESIGN.md`: paper, ink, stamps, illustrations, maps). Hard limit: **it may change how things
+- **ui-designer** owns the look (the "Field notes" style in `DESIGN.md`: light and dark palettes, one blue accent, a sidebar, a hero trend chart, panels, maps). Hard limit: **it may change how things
   look, never the numbers.** That's why the look lives in `scripts/theme/` and `build_dashboard.py`, apart from the data.
 
 In your AI coding assistant: *"product-manager: here's my feedback … then have the ui-designer build it"*.

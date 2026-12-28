@@ -22,8 +22,9 @@ Your taste: clean, calm, confident. Every pixel earns its place, and the data is
   tables stay available.
 
 ## Design system: read `DESIGN.md` first
-The project's style file is **`DESIGN.md`** (repo root): the "Shipping label" direction with warm paper, black ink, one
-safety-orange accent, label cards, stamps, tape, Archivo / IBM Plex type, and the toolkit decisions. It is the single
+The project's style file is **`DESIGN.md`** (repo root): the "Field notes" direction with a green-grey canvas, white
+panels, one blue accent, separate light and dark palettes, Bricolage Grotesque / Instrument Sans type, radius by level, and the
+toolkit decisions. It is the single
 source of truth for colours, type, components, imagery and motion. Use only its tokens. Its "Never use these" list is a hard
 rule: no glass, blur, glowing orbs or decorative gradients. The owner called that look "the regular AI backdrop template".
 

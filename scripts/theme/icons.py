@@ -32,6 +32,8 @@ UI = {
     "runouts": '<path d="M6 2h12M6 22h12"/><path d="M7 2v3a5 5 0 0 0 2.5 4.3L12 11l2.5-1.7A5 5 0 0 0 17 5V2"/><path d="M7 22v-3a5 5 0 0 1 2.5-4.3L12 13l2.5 1.7A5 5 0 0 1 17 19v3"/>',
     "data": '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
     "info": '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+    "search": '<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/>',
+    "chev-l": '<path d="M15 6l-6 6 6 6"/>',
     # stamp glyphs (DESIGN.md: x critical, ! warning, tick good) and label-world glyphs
     "st-x": '<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>',
     "st-bang": '<path d="M12 4.5v10M12 19.2v.3"/>',
