@@ -1,0 +1,640 @@
+{
+ "products": [
+  {
+   "id": 7000000,
+   "title": "Cotton Tee - Black",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0001",
+     "price": "74.99"
+    }
+   ]
+  },
+  {
+   "id": 7000001,
+   "title": "Hoodie - White",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0002",
+     "price": "35.99"
+    }
+   ]
+  },
+  {
+   "id": 7000002,
+   "title": "Track Pants - White",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0003",
+     "price": "71.99"
+    }
+   ]
+  },
+  {
+   "id": 7000003,
+   "title": "Denim Jacket - Black",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0004",
+     "price": "53.99"
+    }
+   ]
+  },
+  {
+   "id": 7000004,
+   "title": "Denim Jacket - Olive",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0005",
+     "price": "71.99"
+    }
+   ]
+  },
+  {
+   "id": 7000005,
+   "title": "Polo Shirt - White",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0006",
+     "price": "44.99"
+    }
+   ]
+  },
+  {
+   "id": 7000006,
+   "title": "Polo Shirt - Navy",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0007",
+     "price": "53.99"
+    }
+   ]
+  },
+  {
+   "id": 7000007,
+   "title": "Linen Shirt - Navy",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0008",
+     "price": "48.99"
+    }
+   ]
+  },
+  {
+   "id": 7000008,
+   "title": "Cargo Shorts - White",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0009",
+     "price": "36.99"
+    }
+   ]
+  },
+  {
+   "id": 7000009,
+   "title": "Cargo Shorts - Navy",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0010",
+     "price": "56.99"
+    }
+   ]
+  },
+  {
+   "id": 7000010,
+   "title": "Cargo Shorts - Tan",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0011",
+     "price": "46.99"
+    }
+   ]
+  },
+  {
+   "id": 7000011,
+   "title": "Wool Sweater - Tan",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0012",
+     "price": "26.99"
+    }
+   ]
+  },
+  {
+   "id": 7000012,
+   "title": "Wool Sweater - Navy",
+   "product_type": "Apparel",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "APP-0013",
+     "price": "87.99"
+    }
+   ]
+  },
+  {
+   "id": 7000013,
+   "title": "Running Shoe - Grey",
+   "product_type": "Footwear",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "FOO-0014",
+     "price": "75.99"
+    }
+   ]
+  },
+  {
+   "id": 7000014,
+   "title": "Canvas Sneaker - Black",
+   "product_type": "Footwear",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "FOO-0015",
+     "price": "125.99"
+    }
+   ]
+  },
+  {
+   "id": 7000015,
+   "title": "Leather Sandal - White",
+   "product_type": "Footwear",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "FOO-0016",
+     "price": "123.99"
+    }
+   ]
+  },
+  {
+   "id": 7000016,
+   "title": "Leather Sandal - Grey",
+   "product_type": "Footwear",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "FOO-0017",
+     "price": "37.99"
+    }
+   ]
+  },
+  {
+   "id": 7000017,
+   "title": "Leather Sandal - Tan",
+   "product_type": "Footwear",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "FOO-0018",
+     "price": "75.99"
+    }
+   ]
+  },
+  {
+   "id": 7000018,
+   "title": "Slide - Olive",
+   "product_type": "Footwear",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "FOO-0019",
+     "price": "58.99"
+    }
+   ]
+  },
+  {
+   "id": 7000019,
+   "title": "Slide - Tan",
+   "product_type": "Footwear",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "FOO-0020",
+     "price": "46.99"
+    }
+   ]
+  },
+  {
+   "id": 7000020,
+   "title": "Trail Boot - Olive",
+   "product_type": "Footwear",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "FOO-0021",
+     "price": "143.99"
+    }
+   ]
+  },
+  {
+   "id": 7000021,
+   "title": "Trail Boot - White",
+   "product_type": "Footwear",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "FOO-0022",
+     "price": "46.99"
+    }
+   ]
+  },
+  {
+   "id": 7000022,
+   "title": "Loafer - Olive",
+   "product_type": "Footwear",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "FOO-0023",
+     "price": "67.99"
+    }
+   ]
+  },
+  {
+   "id": 7000023,
+   "title": "Cap - White",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0024",
+     "price": "27.99"
+    }
+   ]
+  },
+  {
+   "id": 7000024,
+   "title": "Cap - Navy",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0025",
+     "price": "50.99"
+    }
+   ]
+  },
+  {
+   "id": 7000025,
+   "title": "Leather Belt - Grey",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0026",
+     "price": "14.99"
+    }
+   ]
+  },
+  {
+   "id": 7000026,
+   "title": "Leather Belt - Tan",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0027",
+     "price": "30.99"
+    }
+   ]
+  },
+  {
+   "id": 7000027,
+   "title": "Tote Bag - Black",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0028",
+     "price": "50.99"
+    }
+   ]
+  },
+  {
+   "id": 7000028,
+   "title": "Wallet - Grey",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0029",
+     "price": "12.99"
+    }
+   ]
+  },
+  {
+   "id": 7000029,
+   "title": "Wallet - Tan",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0030",
+     "price": "51.99"
+    }
+   ]
+  },
+  {
+   "id": 7000030,
+   "title": "Sunglasses - Black",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0031",
+     "price": "57.99"
+    }
+   ]
+  },
+  {
+   "id": 7000031,
+   "title": "Socks 3-Pack - Grey",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0032",
+     "price": "16.99"
+    }
+   ]
+  },
+  {
+   "id": 7000032,
+   "title": "Socks 3-Pack - Black",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0033",
+     "price": "34.99"
+    }
+   ]
+  },
+  {
+   "id": 7000033,
+   "title": "Socks 3-Pack - Tan",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0034",
+     "price": "68.99"
+    }
+   ]
+  },
+  {
+   "id": 7000034,
+   "title": "Backpack - Olive",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0035",
+     "price": "24.99"
+    }
+   ]
+  },
+  {
+   "id": 7000035,
+   "title": "Backpack - Black",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0036",
+     "price": "62.99"
+    }
+   ]
+  },
+  {
+   "id": 7000036,
+   "title": "Beanie - White",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0037",
+     "price": "59.99"
+    }
+   ]
+  },
+  {
+   "id": 7000037,
+   "title": "Beanie - Black",
+   "product_type": "Accessories",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "ACC-0038",
+     "price": "73.99"
+    }
+   ]
+  },
+  {
+   "id": 7000038,
+   "title": "Ceramic Mug - Navy",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0039",
+     "price": "47.99"
+    }
+   ]
+  },
+  {
+   "id": 7000039,
+   "title": "Ceramic Mug - Tan",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0040",
+     "price": "43.99"
+    }
+   ]
+  },
+  {
+   "id": 7000040,
+   "title": "Ceramic Mug - Olive",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0041",
+     "price": "31.99"
+    }
+   ]
+  },
+  {
+   "id": 7000041,
+   "title": "Scented Candle - White",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0042",
+     "price": "50.99"
+    }
+   ]
+  },
+  {
+   "id": 7000042,
+   "title": "Scented Candle - Olive",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0043",
+     "price": "25.99"
+    }
+   ]
+  },
+  {
+   "id": 7000043,
+   "title": "Throw Blanket - Tan",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0044",
+     "price": "29.99"
+    }
+   ]
+  },
+  {
+   "id": 7000044,
+   "title": "Throw Blanket - Black",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0045",
+     "price": "21.99"
+    }
+   ]
+  },
+  {
+   "id": 7000045,
+   "title": "Cushion Cover - Olive",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0046",
+     "price": "21.99"
+    }
+   ]
+  },
+  {
+   "id": 7000046,
+   "title": "Cushion Cover - Tan",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0047",
+     "price": "52.99"
+    }
+   ]
+  },
+  {
+   "id": 7000047,
+   "title": "Cushion Cover - White",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0048",
+     "price": "44.99"
+    }
+   ]
+  },
+  {
+   "id": 7000048,
+   "title": "Water Bottle - White",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0049",
+     "price": "28.99"
+    }
+   ]
+  },
+  {
+   "id": 7000049,
+   "title": "Water Bottle - Olive",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0050",
+     "price": "29.99"
+    }
+   ]
+  },
+  {
+   "id": 7000050,
+   "title": "Water Bottle - Grey",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0051",
+     "price": "17.99"
+    }
+   ]
+  },
+  {
+   "id": 7000051,
+   "title": "Desk Organizer - Grey",
+   "product_type": "Home",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "HOM-0052",
+     "price": "34.99"
+    }
+   ]
+  },
+  {
+   "id": 7999999,
+   "title": "Gift Card",
+   "product_type": "Gift",
+   "status": "active",
+   "variants": [
+    {
+     "sku": "GIFT-0001",
+     "price": "50.00"
+    }
+   ]
+  }
+ ]
+}

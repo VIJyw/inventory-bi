@@ -1,0 +1,191 @@
+{
+  "generated_at": "2026-12-27T22:45:58-05:00",
+  "report": "Dead stock & inventory value",
+  "run_date": "2026-12-27",
+  "summary": {
+    "total_inventory_value": 310066,
+    "dead_stock_value": 1489,
+    "slow_stock_value": 21691,
+    "overstock_value": 167876,
+    "dead_sku_count": 1,
+    "slow_sku_count": 6,
+    "overstock_sku_count": 7
+  },
+  "value_by_ageing_bucket": {
+    "0-30 days": 286887,
+    "31-60 days": 0,
+    "61-90 days": 21691,
+    "90+ days": 1489
+  },
+  "value_by_category": {
+    "Footwear": 118927,
+    "Accessories": 85671,
+    "Apparel": 67366,
+    "Home": 38102
+  },
+  "value_by_warehouse": {
+    "Reno, NV": 118831,
+    "Dallas, TX": 112287,
+    "Newark, NJ": 78948
+  },
+  "dead_stock": [
+    {
+      "sku": "FOO-0022",
+      "title": "Trail Boot - White",
+      "category": "Footwear",
+      "on_hand": 81,
+      "value_at_cost": 1489,
+      "days_since_last_sale": null,
+      "days_of_cover": null,
+      "supplier": "Summit Footwear Inc",
+      "action": "Clearance at 40-50% off or return to supplier"
+    }
+  ],
+  "slow_stock": [
+    {
+      "sku": "FOO-0015",
+      "title": "Canvas Sneaker - Black",
+      "category": "Footwear",
+      "on_hand": 159,
+      "value_at_cost": 7839,
+      "days_since_last_sale": 63,
+      "days_of_cover": null,
+      "supplier": "Summit Footwear Inc",
+      "action": "Bundle with a fast seller or 20% promo"
+    },
+    {
+      "sku": "FOO-0023",
+      "title": "Loafer - Olive",
+      "category": "Footwear",
+      "on_hand": 157,
+      "value_at_cost": 5654,
+      "days_since_last_sale": 61,
+      "days_of_cover": null,
+      "supplier": "Summit Footwear Inc",
+      "action": "Bundle with a fast seller or 20% promo"
+    },
+    {
+      "sku": "ACC-0031",
+      "title": "Sunglasses - Black",
+      "category": "Accessories",
+      "on_hand": 148,
+      "value_at_cost": 3952,
+      "days_since_last_sale": 68,
+      "days_of_cover": null,
+      "supplier": "Urban Goods Supply",
+      "action": "Bundle with a fast seller or 20% promo"
+    },
+    {
+      "sku": "HOM-0043",
+      "title": "Scented Candle - Olive",
+      "category": "Home",
+      "on_hand": 154,
+      "value_at_cost": 2194,
+      "days_since_last_sale": 64,
+      "days_of_cover": null,
+      "supplier": "Hearth & Home Traders",
+      "action": "Bundle with a fast seller or 20% promo"
+    },
+    {
+      "sku": "HOM-0041",
+      "title": "Ceramic Mug - Olive",
+      "category": "Home",
+      "on_hand": 116,
+      "value_at_cost": 1573,
+      "days_since_last_sale": 66,
+      "days_of_cover": null,
+      "supplier": "Hearth & Home Traders",
+      "action": "Bundle with a fast seller or 20% promo"
+    },
+    {
+      "sku": "ACC-0029",
+      "title": "Wallet - Grey",
+      "category": "Accessories",
+      "on_hand": 98,
+      "value_at_cost": 479,
+      "days_since_last_sale": 61,
+      "days_of_cover": null,
+      "supplier": "Pacific Imports LLC",
+      "action": "Bundle with a fast seller or 20% promo"
+    }
+  ],
+  "overstock": [
+    {
+      "sku": "FOO-0021",
+      "title": "Trail Boot - Olive",
+      "category": "Footwear",
+      "on_hand": 1311,
+      "value_at_cost": 66769,
+      "days_since_last_sale": 1,
+      "days_of_cover": 96,
+      "supplier": "Summit Footwear Inc",
+      "action": "Pause re-orders; consider a promo"
+    },
+    {
+      "sku": "ACC-0034",
+      "title": "Socks 3-Pack - Tan",
+      "category": "Accessories",
+      "on_hand": 688,
+      "value_at_cost": 28194,
+      "days_since_last_sale": 1,
+      "days_of_cover": 103,
+      "supplier": "Urban Goods Supply",
+      "action": "Pause re-orders; consider a promo"
+    },
+    {
+      "sku": "APP-0003",
+      "title": "Track Pants - White",
+      "category": "Apparel",
+      "on_hand": 579,
+      "value_at_cost": 23421,
+      "days_since_last_sale": 1,
+      "days_of_cover": 118,
+      "supplier": "Pacific Imports LLC",
+      "action": "Pause re-orders; consider a promo"
+    },
+    {
+      "sku": "HOM-0045",
+      "title": "Throw Blanket - Black",
+      "category": "Home",
+      "on_hand": 2059,
+      "value_at_cost": 22361,
+      "days_since_last_sale": 1,
+      "days_of_cover": 128,
+      "supplier": "Hearth & Home Traders",
+      "action": "Pause re-orders; consider a promo"
+    },
+    {
+      "sku": "APP-0004",
+      "title": "Denim Jacket - Black",
+      "category": "Apparel",
+      "on_hand": 530,
+      "value_at_cost": 15455,
+      "days_since_last_sale": 1,
+      "days_of_cover": 104,
+      "supplier": "Carolina Textile Co",
+      "action": "Pause re-orders; consider a promo"
+    },
+    {
+      "sku": "ACC-0028",
+      "title": "Tote Bag - Black",
+      "category": "Accessories",
+      "on_hand": 381,
+      "value_at_cost": 8927,
+      "days_since_last_sale": 1,
+      "days_of_cover": 102,
+      "supplier": "Urban Goods Supply",
+      "action": "Pause re-orders; consider a promo"
+    },
+    {
+      "sku": "APP-0009",
+      "title": "Cargo Shorts - White",
+      "category": "Apparel",
+      "on_hand": 124,
+      "value_at_cost": 2749,
+      "days_since_last_sale": 1,
+      "days_of_cover": 120,
+      "supplier": "Carolina Textile Co",
+      "action": "Pause re-orders; consider a promo"
+    }
+  ]
+}

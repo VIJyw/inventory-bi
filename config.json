@@ -1,0 +1,17 @@
+{
+  "mode": "sample",
+  "company_name": "Demo Store (US)",
+  "currency": "USD",
+  "locale": "en-US",
+  "timezone": "America/New_York",
+  "email_to": "",
+  "notion_parent_page": "",
+  "schedule_local_time": "12:01",
+  "thresholds": {
+    "review_days_after_order": 30,
+    "dead_stock_days": 90,
+    "slow_stock_days": 30,
+    "overstock_days_of_cover": 90,
+    "forecast_horizon_days": 30
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "generated_at": "2026-12-27T22:45:58-05:00",
+  "report": "Low stock / Reorder",
+  "run_date": "2026-12-27",
+  "summary": {
+    "critical": 11,
+    "reorder": 3,
+    "ok": 31,
+    "total_order_cost": 57820.8,
+    "total_order_units": 2620
+  },
+  "purchase_orders_by_supplier": [
+    {
+      "supplier": "Hearth & Home Traders",
+      "email": "orders@hearthhome.example",
+      "phone": "(615) 555-0164",
+      "lines": 4,
+      "units": 840,
+      "cost": 17312.7
+    },
+    {
+      "supplier": "Pacific Imports LLC",
+      "email": "po@pacificimports.example",
+      "phone": "(562) 555-0109",
+      "lines": 2,
+      "units": 510,
+      "cost": 14405.4
+    },
+    {
+      "supplier": "Urban Goods Supply",
+      "email": "purchasing@urbangoods.example",
+      "phone": "(312) 555-0122",
+      "lines": 3,
+      "units": 700,
+      "cost": 14250.5
+    },
+    {
+      "supplier": "Carolina Textile Co",
+      "email": "orders@carolinatextile.example",
+      "phone": "(704) 555-0141",
+      "lines": 4,
+      "units": 370,
+      "cost": 7572.2
+    },
+    {
+      "supplier": "Summit Footwear Inc",
+      "email": "po@summitfootwear.example",
+      "phone": "(503) 555-0187",
+      "lines": 1,
+      "units": 200,
+      "cost": 4280.0
+    }
+  ],
+  "items_to_order": [
+    {
+      "sku": "ACC-0037",
+      "title": "Beanie - White",
+      "category": "Accessories",
+      "supplier": "Urban Goods Supply",
+      "on_hand": 0,
+      "open_po_qty": 0,
+      "avg_daily_demand": 2.9,
+      "days_of_cover": 0.0,
+      "lead_time_days": 10,
+      "reorder_point": 58,
+      "status": "CRITICAL",
+      "suggested_order_qty": 150,
+      "order_cost": 4678.5,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 0,
+        "Dallas, TX": 0,
+        "Reno, NV": 0
+      },
+      "supplier_email": "purchasing@urbangoods.example",
+      "supplier_phone": "(312) 555-0122"
+    },
+    {
+      "sku": "APP-0006",
+      "title": "Polo Shirt - White",
+      "category": "Apparel",
+      "supplier": "Carolina Textile Co",
+      "on_hand": 0,
+      "open_po_qty": 0,
+      "avg_daily_demand": 0.47,
+      "days_of_cover": 0.0,
+      "lead_time_days": 7,
+      "reorder_point": 7,
+      "status": "CRITICAL",
+      "suggested_order_qty": 40,
+      "order_cost": 740.0,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 0,
+        "Dallas, TX": 0,
+        "Reno, NV": 0
+      },
+      "supplier_email": "orders@carolinatextile.example",
+      "supplier_phone": "(704) 555-0141"
+    },
+    {
+      "sku": "HOM-0047",
+      "title": "Cushion Cover - Tan",
+      "category": "Home",
+      "supplier": "Hearth & Home Traders",
+      "on_hand": 0,
+      "open_po_qty": 50,
+      "avg_daily_demand": 5.53,
+      "days_of_cover": 0.0,
+      "lead_time_days": 10,
+      "reorder_point": 111,
+      "status": "CRITICAL",
+      "suggested_order_qty": 240,
+      "order_cost": 6139.2,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 0,
+        "Dallas, TX": 0,
+        "Reno, NV": 0
+      },
+      "supplier_email": "orders@hearthhome.example",
+      "supplier_phone": "(615) 555-0164"
+    },
+    {
+      "sku": "ACC-0035",
+      "title": "Backpack - Olive",
+      "category": "Accessories",
+      "supplier": "Urban Goods Supply",
+      "on_hand": 1,
+      "open_po_qty": 0,
+      "avg_daily_demand": 5.9,
+      "days_of_cover": 0.2,
+      "lead_time_days": 13,
+      "reorder_point": 118,
+      "status": "CRITICAL",
+      "suggested_order_qty": 300,
+      "order_cost": 2922.0,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 0,
+        "Dallas, TX": 0,
+        "Reno, NV": 1
+      },
+      "supplier_email": "purchasing@urbangoods.example",
+      "supplier_phone": "(312) 555-0122"
+    },
+    {
+      "sku": "HOM-0052",
+      "title": "Desk Organizer - Grey",
+      "category": "Home",
+      "supplier": "Hearth & Home Traders",
+      "on_hand": 7,
+      "open_po_qty": 0,
+      "avg_daily_demand": 10.07,
+      "days_of_cover": 0.7,
+      "lead_time_days": 12,
+      "reorder_point": 191,
+      "status": "CRITICAL",
+      "suggested_order_qty": 500,
+      "order_cost": 9395.0,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 5,
+        "Dallas, TX": 1,
+        "Reno, NV": 1
+      },
+      "supplier_email": "orders@hearthhome.example",
+      "supplier_phone": "(615) 555-0164"
+    },
+    {
+      "sku": "ACC-0038",
+      "title": "Beanie - Black",
+      "category": "Accessories",
+      "supplier": "Urban Goods Supply",
+      "on_hand": 28,
+      "open_po_qty": 0,
+      "avg_daily_demand": 5.23,
+      "days_of_cover": 5.4,
+      "lead_time_days": 13,
+      "reorder_point": 94,
+      "status": "CRITICAL",
+      "suggested_order_qty": 250,
+      "order_cost": 6650.0,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 15,
+        "Dallas, TX": 2,
+        "Reno, NV": 11
+      },
+      "supplier_email": "purchasing@urbangoods.example",
+      "supplier_phone": "(312) 555-0122"
+    },
+    {
+      "sku": "APP-0005",
+      "title": "Denim Jacket - Olive",
+      "category": "Apparel",
+      "supplier": "Pacific Imports LLC",
+      "on_hand": 47,
+      "open_po_qty": 0,
+      "avg_daily_demand": 7.9,
+      "days_of_cover": 5.9,
+      "lead_time_days": 21,
+      "reorder_point": 245,
+      "status": "CRITICAL",
+      "suggested_order_qty": 450,
+      "order_cost": 13590.0,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 5,
+        "Dallas, TX": 39,
+        "Reno, NV": 3
+      },
+      "supplier_email": "po@pacificimports.example",
+      "supplier_phone": "(562) 555-0109"
+    },
+    {
+      "sku": "FOO-0020",
+      "title": "Slide - Tan",
+      "category": "Footwear",
+      "supplier": "Summit Footwear Inc",
+      "on_hand": 37,
+      "open_po_qty": 25,
+      "avg_daily_demand": 5.17,
+      "days_of_cover": 7.2,
+      "lead_time_days": 12,
+      "reorder_point": 98,
+      "status": "CRITICAL",
+      "suggested_order_qty": 200,
+      "order_cost": 4280.0,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 7,
+        "Dallas, TX": 29,
+        "Reno, NV": 1
+      },
+      "supplier_email": "po@summitfootwear.example",
+      "supplier_phone": "(503) 555-0187"
+    },
+    {
+      "sku": "HOM-0040",
+      "title": "Ceramic Mug - Tan",
+      "category": "Home",
+      "supplier": "Hearth & Home Traders",
+      "on_hand": 5,
+      "open_po_qty": 0,
+      "avg_daily_demand": 0.63,
+      "days_of_cover": 7.9,
+      "lead_time_days": 15,
+      "reorder_point": 14,
+      "status": "CRITICAL",
+      "suggested_order_qty": 50,
+      "order_cost": 951.5,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 2,
+        "Dallas, TX": 2,
+        "Reno, NV": 1
+      },
+      "supplier_email": "orders@hearthhome.example",
+      "supplier_phone": "(615) 555-0164"
+    },
+    {
+      "sku": "HOM-0044",
+      "title": "Throw Blanket - Tan",
+      "category": "Home",
+      "supplier": "Hearth & Home Traders",
+      "on_hand": 10,
+      "open_po_qty": 0,
+      "avg_daily_demand": 1.1,
+      "days_of_cover": 9.1,
+      "lead_time_days": 12,
+      "reorder_point": 19,
+      "status": "CRITICAL",
+      "suggested_order_qty": 50,
+      "order_cost": 827.0,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 4,
+        "Dallas, TX": 2,
+        "Reno, NV": 4
+      },
+      "supplier_email": "orders@hearthhome.example",
+      "supplier_phone": "(615) 555-0164"
+    },
+    {
+      "sku": "FOO-0017",
+      "title": "Leather Sandal - Grey",
+      "category": "Footwear",
+      "supplier": "Pacific Imports LLC",
+      "on_hand": 9,
+      "open_po_qty": 0,
+      "avg_daily_demand": 0.97,
+      "days_of_cover": 9.3,
+      "lead_time_days": 24,
+      "reorder_point": 30,
+      "status": "CRITICAL",
+      "suggested_order_qty": 60,
+      "order_cost": 815.4,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 3,
+        "Dallas, TX": 4,
+        "Reno, NV": 2
+      },
+      "supplier_email": "po@pacificimports.example",
+      "supplier_phone": "(562) 555-0109"
+    },
+    {
+      "sku": "APP-0007",
+      "title": "Polo Shirt - Navy",
+      "category": "Apparel",
+      "supplier": "Carolina Textile Co",
+      "on_hand": 38,
+      "open_po_qty": 0,
+      "avg_daily_demand": 4.67,
+      "days_of_cover": 8.1,
+      "lead_time_days": 7,
+      "reorder_point": 65,
+      "status": "REORDER",
+      "suggested_order_qty": 200,
+      "order_cost": 3930.0,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 0,
+        "Dallas, TX": 19,
+        "Reno, NV": 19
+      },
+      "supplier_email": "orders@carolinatextile.example",
+      "supplier_phone": "(704) 555-0141"
+    },
+    {
+      "sku": "APP-0002",
+      "title": "Hoodie - White",
+      "category": "Apparel",
+      "supplier": "Carolina Textile Co",
+      "on_hand": 9,
+      "open_po_qty": 0,
+      "avg_daily_demand": 0.87,
+      "days_of_cover": 10.4,
+      "lead_time_days": 10,
+      "reorder_point": 17,
+      "status": "REORDER",
+      "suggested_order_qty": 50,
+      "order_cost": 755.0,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 4,
+        "Dallas, TX": 3,
+        "Reno, NV": 2
+      },
+      "supplier_email": "orders@carolinatextile.example",
+      "supplier_phone": "(704) 555-0141"
+    },
+    {
+      "sku": "APP-0001",
+      "title": "Cotton Tee - Black",
+      "category": "Apparel",
+      "supplier": "Carolina Textile Co",
+      "on_hand": 24,
+      "open_po_qty": 0,
+      "avg_daily_demand": 2.23,
+      "days_of_cover": 10.7,
+      "lead_time_days": 5,
+      "reorder_point": 34,
+      "status": "REORDER",
+      "suggested_order_qty": 80,
+      "order_cost": 2147.2,
+      "on_hand_by_warehouse": {
+        "Newark, NJ": 21,
+        "Dallas, TX": 2,
+        "Reno, NV": 1
+      },
+      "supplier_email": "orders@carolinatextile.example",
+      "supplier_phone": "(704) 555-0141"
+    }
+  ]
+}

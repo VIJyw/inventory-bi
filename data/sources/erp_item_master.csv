@@ -1,0 +1,53 @@
+Item Code,Item Name,Category,Unit Cost (USD),Selling Price (USD),Supplier ID,Supplier Name,Lead Time (days),Min Order Qty,Safety Stock Days,Supplier Email,Supplier Phone
+APP-0001,Cotton Tee - Black,Apparel,26.84,74.99,SUP-01,Carolina Textile Co,5,20,10,orders@carolinatextile.example,(704) 555-0141
+APP-0002,Hoodie - White,Apparel,15.1,35.99,SUP-01,Carolina Textile Co,10,50,10,orders@carolinatextile.example,(704) 555-0141
+APP-0003,Track Pants - White,Apparel,40.45,71.99,SUP-05,Pacific Imports LLC,21,25,7,po@pacificimports.example,(562) 555-0109
+APP-0004,Denim Jacket - Black,Apparel,29.16,58.99,SUP-01,Carolina Textile Co,10,20,7,orders@carolinatextile.example,(704) 555-0141
+APP-0005,Denim Jacket - Olive,Apparel,30.2,71.99,SUP-05,Pacific Imports LLC,21,50,10,po@pacificimports.example,(562) 555-0109
+APP-0006,Polo Shirt - White,Apparel,18.5,44.99,SUP-01,Carolina Textile Co,7,20,7,orders@carolinatextile.example,(704) 555-0141
+APP-0007,Polo Shirt - Navy,Apparel,19.65,53.99,SUP-01,Carolina Textile Co,7,50,7,orders@carolinatextile.example,(704) 555-0141
+APP-0008,Linen Shirt - Navy,Apparel,27.98,48.99,SUP-01,Carolina Textile Co,10,10,5,orders@carolinatextile.example,(704) 555-0141
+APP-0009,Cargo Shorts - White,Apparel,22.17,36.99,SUP-01,Carolina Textile Co,10,20,7,orders@carolinatextile.example,(704) 555-0141
+APP-0010,Cargo Shorts - Navy,Apparel,20.85,56.99,SUP-01,Carolina Textile Co,7,50,5,orders@carolinatextile.example,(704) 555-0141
+APP-0011,Cargo Shorts - Tan,Apparel,24.45,46.99,SUP-01,Carolina Textile Co,7,10,7,orders@carolinatextile.example,(704) 555-0141
+APP-0012,Wool Sweater - Tan,Apparel,10.65,26.99,SUP-01,Carolina Textile Co,7,25,10,orders@carolinatextile.example,(704) 555-0141
+APP-0013,Wool Sweater - Navy,Apparel,42.66,87.99,SUP-01,Carolina Textile Co,5,25,7,orders@carolinatextile.example,(704) 555-0141
+FOO-0014,Running Shoe - Grey,Footwear,43.28,75.99,SUP-05,Pacific Imports LLC,21,20,5,po@pacificimports.example,(562) 555-0109
+FOO-0015,Canvas Sneaker - Black,Footwear,49.3,125.99,SUP-02,Summit Footwear Inc,17,50,7,po@summitfootwear.example,(503) 555-0187
+FOO-0016,Leather Sandal - White,Footwear,45.38,123.99,SUP-02,Summit Footwear Inc,12,50,5,po@summitfootwear.example,(503) 555-0187
+FOO-0017,Leather Sandal - Grey,Footwear,13.59,37.99,SUP-05,Pacific Imports LLC,24,20,7,po@pacificimports.example,(562) 555-0109
+FOO-0018,Leather Sandal - Tan,Footwear,37.54,75.99,SUP-02,Summit Footwear Inc,14,50,7,po@summitfootwear.example,(503) 555-0187
+FOO-0019,Slide - Olive,Footwear,35.16,58.99,SUP-02,Summit Footwear Inc,14,50,7,po@summitfootwear.example,(503) 555-0187
+FOO-0020,Slide - Tan,Footwear,21.4,46.99,SUP-02,Summit Footwear Inc,12,20,7,po@summitfootwear.example,(503) 555-0187
+FOO-0021,Trail Boot - Olive,Footwear,50.93,143.99,SUP-02,Summit Footwear Inc,14,10,7,po@summitfootwear.example,(503) 555-0187
+FOO-0022,Trail Boot - White,Footwear,18.38,46.99,SUP-02,Summit Footwear Inc,14,25,10,po@summitfootwear.example,(503) 555-0187
+FOO-0023,Loafer - Olive,Footwear,36.01,67.99,SUP-02,Summit Footwear Inc,14,50,7,po@summitfootwear.example,(503) 555-0187
+ACC-0024,Cap - White,Accessories,16.23,27.99,SUP-03,Urban Goods Supply,13,10,5,purchasing@urbangoods.example,(312) 555-0122
+ACC-0025,Cap - Navy,Accessories,22.99,50.99,SUP-03,Urban Goods Supply,10,25,10,purchasing@urbangoods.example,(312) 555-0122
+ACC-0026,Leather Belt - Grey,Accessories,6.42,14.99,SUP-03,Urban Goods Supply,8,10,5,purchasing@urbangoods.example,(312) 555-0122
+ACC-0027,Leather Belt - Tan,Accessories,15.66,30.99,SUP-05,Pacific Imports LLC,19,20,7,po@pacificimports.example,(562) 555-0109
+ACC-0028,Tote Bag - Black,Accessories,23.43,50.99,SUP-03,Urban Goods Supply,10,20,5,purchasing@urbangoods.example,(312) 555-0122
+ACC-0029,Wallet - Grey,Accessories,4.89,12.99,SUP-05,Pacific Imports LLC,19,20,10,po@pacificimports.example,(562) 555-0109
+ACC-0030,Wallet - Tan,Accessories,24.55,51.99,SUP-03,Urban Goods Supply,13,25,7,purchasing@urbangoods.example,(312) 555-0122
+ACC-0031,Sunglasses - Black,Accessories,26.7,57.99,SUP-03,Urban Goods Supply,10,20,10,purchasing@urbangoods.example,(312) 555-0122
+ACC-0032,Socks 3-Pack - Grey,Accessories,6.49,16.99,SUP-05,Pacific Imports LLC,24,50,10,po@pacificimports.example,(562) 555-0109
+ACC-0033,Socks 3-Pack - Black,Accessories,13.15,34.99,SUP-03,Urban Goods Supply,10,25,7,purchasing@urbangoods.example,(312) 555-0122
+ACC-0034,Socks 3-Pack - Tan,Accessories,40.98,68.99,SUP-03,Urban Goods Supply,10,20,10,purchasing@urbangoods.example,(312) 555-0122
+ACC-0035,Backpack - Olive,Accessories,9.74,24.99,SUP-03,Urban Goods Supply,13,50,7,purchasing@urbangoods.example,(312) 555-0122
+ACC-0036,Backpack - Black,Accessories,34.97,62.99,SUP-03,Urban Goods Supply,13,20,5,purchasing@urbangoods.example,(312) 555-0122
+ACC-0037,Beanie - White,Accessories,31.19,59.99,SUP-03,Urban Goods Supply,10,10,10,purchasing@urbangoods.example,(312) 555-0122
+ACC-0038,Beanie - Black,Accessories,26.6,73.99,SUP-03,Urban Goods Supply,13,50,5,purchasing@urbangoods.example,(312) 555-0122
+HOM-0039,Ceramic Mug - Navy,Home,27.9,47.99,SUP-05,Pacific Imports LLC,21,20,10,po@pacificimports.example,(562) 555-0109
+HOM-0040,Ceramic Mug - Tan,Home,19.03,43.99,SUP-04,Hearth & Home Traders,15,25,7,orders@hearthhome.example,(615) 555-0164
+HOM-0041,Ceramic Mug - Olive,Home,13.56,31.99,SUP-04,Hearth & Home Traders,12,20,10,orders@hearthhome.example,(615) 555-0164
+HOM-0042,Scented Candle - White,Home,21.72,50.99,SUP-04,Hearth & Home Traders,12,25,7,orders@hearthhome.example,(615) 555-0164
+HOM-0043,Scented Candle - Olive,Home,14.25,25.99,SUP-04,Hearth & Home Traders,12,50,7,orders@hearthhome.example,(615) 555-0164
+HOM-0044,Throw Blanket - Tan,Home,16.54,29.99,SUP-04,Hearth & Home Traders,12,25,5,orders@hearthhome.example,(615) 555-0164
+HOM-0045,Throw Blanket - Black,Home,10.86,21.99,SUP-04,Hearth & Home Traders,15,50,5,orders@hearthhome.example,(615) 555-0164
+HOM-0046,Cushion Cover - Olive,Home,12.12,21.99,SUP-04,Hearth & Home Traders,12,50,5,orders@hearthhome.example,(615) 555-0164
+HOM-0047,Cushion Cover - Tan,Home,25.58,52.99,SUP-04,Hearth & Home Traders,10,20,10,orders@hearthhome.example,(615) 555-0164
+HOM-0048,Cushion Cover - White,Home,25.95,44.99,SUP-04,Hearth & Home Traders,12,20,7,orders@hearthhome.example,(615) 555-0164
+HOM-0049,Water Bottle - White,Home,10.71,28.99,SUP-04,Hearth & Home Traders,12,10,7,orders@hearthhome.example,(615) 555-0164
+HOM-0050,Water Bottle - Olive,Home,15.79,29.99,SUP-04,Hearth & Home Traders,15,20,5,orders@hearthhome.example,(615) 555-0164
+HOM-0051,Water Bottle - Grey,Home,8.92,17.99,SUP-04,Hearth & Home Traders,12,25,10,orders@hearthhome.example,(615) 555-0164
+HOM-0052,Desk Organizer - Grey,Home,18.79,34.99,SUP-04,Hearth & Home Traders,12,20,7,orders@hearthhome.example,(615) 555-0164
